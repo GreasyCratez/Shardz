@@ -1,0 +1,18 @@
+{
+  "name": "Shardz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Shrd",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Sampler",
+  "file32": "VST/shardz-arm32.so",
+  "file64": "VST/shardz-arm64.so",
+  "description": "One sound cut into up to sixteen slices: pads or melodies, one-shot, loop or an evolving forward and backward chain, effects per slice, arp, pulse and capture to a WAV file.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

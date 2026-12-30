@@ -1,0 +1,6303 @@
+{
+ "name": "Shardz",
+ "vendor": "GreasyCratez",
+ "uid": "Shrd",
+ "uidInt": 1399353956,
+ "version": 1000,
+ "isInstrument": true,
+ "numInputs": 0,
+ "numOutputs": 2,
+ "numPrograms": 34,
+ "mpe": false,
+ "programs": [
+  "Init",
+  "Snare Echo",
+  "Break Sixteen",
+  "Crushed Kit",
+  "Turnaround",
+  "Stutter Arp",
+  "Pulse Break",
+  "Wide Kit",
+  "Backwards Hats",
+  "Half Tape",
+  "Chop Choir",
+  "Voice Melody",
+  "Talking Keys",
+  "Vocal Gate",
+  "Vowel Arp",
+  "Stab Pads",
+  "Dub Stabs",
+  "Evolving Chords",
+  "Chord Loop Keys",
+  "Low Pass Soul",
+  "One Note Harp",
+  "Pluck Arp",
+  "Loop Pluck Pad",
+  "Pluck Wander",
+  "Bell Keys",
+  "Bell Rain",
+  "Reverse Bells",
+  "Bass Pads",
+  "Bass Keys",
+  "Bass Sequence",
+  "Glass Drone",
+  "Glass Keys",
+  "Shard Gate",
+  "Attack Finder"
+ ],
+ "params": [
+  {
+   "index": 0,
+   "id": null,
+   "name": "Output",
+   "label": "",
+   "display": "-1.0 dB",
+   "default": 0.75,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 1,
+   "id": null,
+   "name": "Sample",
+   "label": "",
+   "display": "Break Loop",
+   "default": 0.142857,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "My File",
+    "Break Loop",
+    "Vocal Chop",
+    "Chord Stabs",
+    "Pluck Riff",
+    "Bell Line",
+    "Bass Walk",
+    "Glass Air"
+   ]
+  },
+  {
+   "index": 2,
+   "id": null,
+   "name": "Attack",
+   "label": "",
+   "display": "1.2 ms",
+   "default": 0.105554,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 3,
+   "id": null,
+   "name": "Start",
+   "label": "",
+   "display": "0.0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 4,
+   "id": null,
+   "name": "End",
+   "label": "",
+   "display": "100.0%",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 5,
+   "id": null,
+   "name": "Slices",
+   "label": "",
+   "display": "8",
+   "default": 0.466667,
+   "automatable": true,
+   "kind": "int",
+   "choices": [],
+   "min": 1,
+   "max": 16
+  },
+  {
+   "index": 6,
+   "id": null,
+   "name": "Slicing",
+   "label": "",
+   "display": "Equal",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Equal",
+    "Attacks"
+   ]
+  },
+  {
+   "index": 7,
+   "id": null,
+   "name": "Key Mode",
+   "label": "",
+   "display": "Slice Keys",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Pitch Keys",
+    "Slice Keys"
+   ]
+  },
+  {
+   "index": 8,
+   "id": null,
+   "name": "Selection",
+   "label": "",
+   "display": "No Repeat",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "In Order",
+    "No Repeat",
+    "Random"
+   ]
+  },
+  {
+   "index": 9,
+   "id": null,
+   "name": "Playback",
+   "label": "",
+   "display": "One-Shot",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "One-Shot",
+    "Continuous",
+    "Evolving"
+   ]
+  },
+  {
+   "index": 10,
+   "id": null,
+   "name": "Release",
+   "label": "",
+   "display": "120 ms",
+   "default": 0.523303,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 11,
+   "id": null,
+   "name": "Sustain",
+   "label": "",
+   "display": "100%",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 12,
+   "id": null,
+   "name": "Transpose",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-24 st",
+    "-23 st",
+    "-22 st",
+    "-21 st",
+    "-20 st",
+    "-19 st",
+    "-18 st",
+    "-17 st",
+    "-16 st",
+    "-15 st",
+    "-14 st",
+    "-13 st",
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st",
+    "+13 st",
+    "+14 st",
+    "+15 st",
+    "+16 st",
+    "+17 st",
+    "+18 st",
+    "+19 st",
+    "+20 st",
+    "+21 st",
+    "+22 st",
+    "+23 st",
+    "+24 st"
+   ]
+  },
+  {
+   "index": 13,
+   "id": null,
+   "name": "BPM Sync",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 14,
+   "id": null,
+   "name": "Sample BPM",
+   "label": "",
+   "display": "Auto 120",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 15,
+   "id": null,
+   "name": "Arp",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 16,
+   "id": null,
+   "name": "Arp Rate",
+   "label": "",
+   "display": "1/16",
+   "default": 0.6,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "1/4",
+    "1/8",
+    "1/8 T",
+    "1/16",
+    "1/16 T",
+    "1/32"
+   ]
+  },
+  {
+   "index": 17,
+   "id": null,
+   "name": "Arp Direction",
+   "label": "",
+   "display": "Up",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Up",
+    "Up-Down",
+    "Down-Up",
+    "Random"
+   ]
+  },
+  {
+   "index": 18,
+   "id": null,
+   "name": "Pulse Depth",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 19,
+   "id": null,
+   "name": "Pulse Rate",
+   "label": "",
+   "display": "1/16",
+   "default": 0.75,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/16",
+    "1/32"
+   ]
+  },
+  {
+   "index": 20,
+   "id": null,
+   "name": "Pulse Feel",
+   "label": "",
+   "display": "Straight",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Straight",
+    "Dotted",
+    "Triplet"
+   ]
+  },
+  {
+   "index": 21,
+   "id": null,
+   "name": "Pulse Swing",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 22,
+   "id": null,
+   "name": "Echo Time",
+   "label": "",
+   "display": "1/8 D",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "1/16",
+    "1/8",
+    "1/8 D",
+    "1/4",
+    "1/4 D"
+   ]
+  },
+  {
+   "index": 23,
+   "id": null,
+   "name": "Echo Repeat",
+   "label": "",
+   "display": "38%",
+   "default": 0.422222,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 24,
+   "id": null,
+   "name": "Echo Tone",
+   "label": "",
+   "display": "50%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 25,
+   "id": null,
+   "name": "Echo Level",
+   "label": "",
+   "display": "70%",
+   "default": 0.7,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 26,
+   "id": null,
+   "name": "Reverb Size",
+   "label": "",
+   "display": "55%",
+   "default": 0.55,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 27,
+   "id": null,
+   "name": "Reverb Damp",
+   "label": "",
+   "display": "45%",
+   "default": 0.45,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 28,
+   "id": null,
+   "name": "Reverb Level",
+   "label": "",
+   "display": "70%",
+   "default": 0.7,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 29,
+   "id": null,
+   "name": "Rnd Pan",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 30,
+   "id": null,
+   "name": "Rnd Auto Pan",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 31,
+   "id": null,
+   "name": "Rnd Crush",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 32,
+   "id": null,
+   "name": "Rnd Echo",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 33,
+   "id": null,
+   "name": "Rnd Reverb",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 34,
+   "id": null,
+   "name": "Rnd EQ",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 35,
+   "id": null,
+   "name": "Rnd Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 36,
+   "id": null,
+   "name": "S1 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 37,
+   "id": null,
+   "name": "S1 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 38,
+   "id": null,
+   "name": "S1 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 39,
+   "id": null,
+   "name": "S1 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 40,
+   "id": null,
+   "name": "S1 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 41,
+   "id": null,
+   "name": "S1 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 42,
+   "id": null,
+   "name": "S1 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 43,
+   "id": null,
+   "name": "S1 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 44,
+   "id": null,
+   "name": "S1 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 45,
+   "id": null,
+   "name": "S1 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 46,
+   "id": null,
+   "name": "S1 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 47,
+   "id": null,
+   "name": "S1 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 48,
+   "id": null,
+   "name": "S1 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 49,
+   "id": null,
+   "name": "S1 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 50,
+   "id": null,
+   "name": "S1 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 51,
+   "id": null,
+   "name": "S1 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 52,
+   "id": null,
+   "name": "S1 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 53,
+   "id": null,
+   "name": "S1 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 54,
+   "id": null,
+   "name": "S1 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 55,
+   "id": null,
+   "name": "S2 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 56,
+   "id": null,
+   "name": "S2 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 57,
+   "id": null,
+   "name": "S2 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 58,
+   "id": null,
+   "name": "S2 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 59,
+   "id": null,
+   "name": "S2 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 60,
+   "id": null,
+   "name": "S2 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 61,
+   "id": null,
+   "name": "S2 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 62,
+   "id": null,
+   "name": "S2 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 63,
+   "id": null,
+   "name": "S2 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 64,
+   "id": null,
+   "name": "S2 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 65,
+   "id": null,
+   "name": "S2 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 66,
+   "id": null,
+   "name": "S2 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 67,
+   "id": null,
+   "name": "S2 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 68,
+   "id": null,
+   "name": "S2 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 69,
+   "id": null,
+   "name": "S2 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 70,
+   "id": null,
+   "name": "S2 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 71,
+   "id": null,
+   "name": "S2 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 72,
+   "id": null,
+   "name": "S2 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 73,
+   "id": null,
+   "name": "S2 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 74,
+   "id": null,
+   "name": "S3 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 75,
+   "id": null,
+   "name": "S3 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 76,
+   "id": null,
+   "name": "S3 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 77,
+   "id": null,
+   "name": "S3 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 78,
+   "id": null,
+   "name": "S3 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 79,
+   "id": null,
+   "name": "S3 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 80,
+   "id": null,
+   "name": "S3 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 81,
+   "id": null,
+   "name": "S3 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 82,
+   "id": null,
+   "name": "S3 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 83,
+   "id": null,
+   "name": "S3 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 84,
+   "id": null,
+   "name": "S3 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 85,
+   "id": null,
+   "name": "S3 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 86,
+   "id": null,
+   "name": "S3 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 87,
+   "id": null,
+   "name": "S3 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 88,
+   "id": null,
+   "name": "S3 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 89,
+   "id": null,
+   "name": "S3 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 90,
+   "id": null,
+   "name": "S3 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 91,
+   "id": null,
+   "name": "S3 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 92,
+   "id": null,
+   "name": "S3 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 93,
+   "id": null,
+   "name": "S4 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 94,
+   "id": null,
+   "name": "S4 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 95,
+   "id": null,
+   "name": "S4 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 96,
+   "id": null,
+   "name": "S4 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 97,
+   "id": null,
+   "name": "S4 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 98,
+   "id": null,
+   "name": "S4 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 99,
+   "id": null,
+   "name": "S4 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 100,
+   "id": null,
+   "name": "S4 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 101,
+   "id": null,
+   "name": "S4 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 102,
+   "id": null,
+   "name": "S4 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 103,
+   "id": null,
+   "name": "S4 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 104,
+   "id": null,
+   "name": "S4 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 105,
+   "id": null,
+   "name": "S4 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 106,
+   "id": null,
+   "name": "S4 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 107,
+   "id": null,
+   "name": "S4 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 108,
+   "id": null,
+   "name": "S4 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 109,
+   "id": null,
+   "name": "S4 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 110,
+   "id": null,
+   "name": "S4 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 111,
+   "id": null,
+   "name": "S4 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 112,
+   "id": null,
+   "name": "S5 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 113,
+   "id": null,
+   "name": "S5 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 114,
+   "id": null,
+   "name": "S5 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 115,
+   "id": null,
+   "name": "S5 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 116,
+   "id": null,
+   "name": "S5 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 117,
+   "id": null,
+   "name": "S5 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 118,
+   "id": null,
+   "name": "S5 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 119,
+   "id": null,
+   "name": "S5 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 120,
+   "id": null,
+   "name": "S5 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 121,
+   "id": null,
+   "name": "S5 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 122,
+   "id": null,
+   "name": "S5 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 123,
+   "id": null,
+   "name": "S5 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 124,
+   "id": null,
+   "name": "S5 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 125,
+   "id": null,
+   "name": "S5 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 126,
+   "id": null,
+   "name": "S5 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 127,
+   "id": null,
+   "name": "S5 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 128,
+   "id": null,
+   "name": "S5 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 129,
+   "id": null,
+   "name": "S5 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 130,
+   "id": null,
+   "name": "S5 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 131,
+   "id": null,
+   "name": "S6 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 132,
+   "id": null,
+   "name": "S6 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 133,
+   "id": null,
+   "name": "S6 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 134,
+   "id": null,
+   "name": "S6 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 135,
+   "id": null,
+   "name": "S6 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 136,
+   "id": null,
+   "name": "S6 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 137,
+   "id": null,
+   "name": "S6 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 138,
+   "id": null,
+   "name": "S6 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 139,
+   "id": null,
+   "name": "S6 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 140,
+   "id": null,
+   "name": "S6 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 141,
+   "id": null,
+   "name": "S6 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 142,
+   "id": null,
+   "name": "S6 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 143,
+   "id": null,
+   "name": "S6 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 144,
+   "id": null,
+   "name": "S6 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 145,
+   "id": null,
+   "name": "S6 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 146,
+   "id": null,
+   "name": "S6 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 147,
+   "id": null,
+   "name": "S6 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 148,
+   "id": null,
+   "name": "S6 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 149,
+   "id": null,
+   "name": "S6 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 150,
+   "id": null,
+   "name": "S7 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 151,
+   "id": null,
+   "name": "S7 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 152,
+   "id": null,
+   "name": "S7 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 153,
+   "id": null,
+   "name": "S7 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 154,
+   "id": null,
+   "name": "S7 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 155,
+   "id": null,
+   "name": "S7 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 156,
+   "id": null,
+   "name": "S7 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 157,
+   "id": null,
+   "name": "S7 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 158,
+   "id": null,
+   "name": "S7 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 159,
+   "id": null,
+   "name": "S7 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 160,
+   "id": null,
+   "name": "S7 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 161,
+   "id": null,
+   "name": "S7 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 162,
+   "id": null,
+   "name": "S7 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 163,
+   "id": null,
+   "name": "S7 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 164,
+   "id": null,
+   "name": "S7 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 165,
+   "id": null,
+   "name": "S7 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 166,
+   "id": null,
+   "name": "S7 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 167,
+   "id": null,
+   "name": "S7 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 168,
+   "id": null,
+   "name": "S7 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 169,
+   "id": null,
+   "name": "S8 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 170,
+   "id": null,
+   "name": "S8 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 171,
+   "id": null,
+   "name": "S8 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 172,
+   "id": null,
+   "name": "S8 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 173,
+   "id": null,
+   "name": "S8 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 174,
+   "id": null,
+   "name": "S8 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 175,
+   "id": null,
+   "name": "S8 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 176,
+   "id": null,
+   "name": "S8 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 177,
+   "id": null,
+   "name": "S8 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 178,
+   "id": null,
+   "name": "S8 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 179,
+   "id": null,
+   "name": "S8 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 180,
+   "id": null,
+   "name": "S8 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 181,
+   "id": null,
+   "name": "S8 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 182,
+   "id": null,
+   "name": "S8 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 183,
+   "id": null,
+   "name": "S8 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 184,
+   "id": null,
+   "name": "S8 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 185,
+   "id": null,
+   "name": "S8 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 186,
+   "id": null,
+   "name": "S8 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 187,
+   "id": null,
+   "name": "S8 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 188,
+   "id": null,
+   "name": "S9 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 189,
+   "id": null,
+   "name": "S9 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 190,
+   "id": null,
+   "name": "S9 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 191,
+   "id": null,
+   "name": "S9 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 192,
+   "id": null,
+   "name": "S9 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 193,
+   "id": null,
+   "name": "S9 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 194,
+   "id": null,
+   "name": "S9 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 195,
+   "id": null,
+   "name": "S9 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 196,
+   "id": null,
+   "name": "S9 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 197,
+   "id": null,
+   "name": "S9 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 198,
+   "id": null,
+   "name": "S9 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 199,
+   "id": null,
+   "name": "S9 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 200,
+   "id": null,
+   "name": "S9 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 201,
+   "id": null,
+   "name": "S9 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 202,
+   "id": null,
+   "name": "S9 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 203,
+   "id": null,
+   "name": "S9 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 204,
+   "id": null,
+   "name": "S9 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 205,
+   "id": null,
+   "name": "S9 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 206,
+   "id": null,
+   "name": "S9 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 207,
+   "id": null,
+   "name": "S10 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 208,
+   "id": null,
+   "name": "S10 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 209,
+   "id": null,
+   "name": "S10 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 210,
+   "id": null,
+   "name": "S10 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 211,
+   "id": null,
+   "name": "S10 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 212,
+   "id": null,
+   "name": "S10 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 213,
+   "id": null,
+   "name": "S10 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 214,
+   "id": null,
+   "name": "S10 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 215,
+   "id": null,
+   "name": "S10 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 216,
+   "id": null,
+   "name": "S10 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 217,
+   "id": null,
+   "name": "S10 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 218,
+   "id": null,
+   "name": "S10 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 219,
+   "id": null,
+   "name": "S10 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 220,
+   "id": null,
+   "name": "S10 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 221,
+   "id": null,
+   "name": "S10 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 222,
+   "id": null,
+   "name": "S10 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 223,
+   "id": null,
+   "name": "S10 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 224,
+   "id": null,
+   "name": "S10 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 225,
+   "id": null,
+   "name": "S10 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 226,
+   "id": null,
+   "name": "S11 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 227,
+   "id": null,
+   "name": "S11 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 228,
+   "id": null,
+   "name": "S11 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 229,
+   "id": null,
+   "name": "S11 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 230,
+   "id": null,
+   "name": "S11 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 231,
+   "id": null,
+   "name": "S11 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 232,
+   "id": null,
+   "name": "S11 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 233,
+   "id": null,
+   "name": "S11 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 234,
+   "id": null,
+   "name": "S11 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 235,
+   "id": null,
+   "name": "S11 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 236,
+   "id": null,
+   "name": "S11 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 237,
+   "id": null,
+   "name": "S11 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 238,
+   "id": null,
+   "name": "S11 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 239,
+   "id": null,
+   "name": "S11 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 240,
+   "id": null,
+   "name": "S11 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 241,
+   "id": null,
+   "name": "S11 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 242,
+   "id": null,
+   "name": "S11 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 243,
+   "id": null,
+   "name": "S11 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 244,
+   "id": null,
+   "name": "S11 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 245,
+   "id": null,
+   "name": "S12 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 246,
+   "id": null,
+   "name": "S12 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 247,
+   "id": null,
+   "name": "S12 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 248,
+   "id": null,
+   "name": "S12 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 249,
+   "id": null,
+   "name": "S12 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 250,
+   "id": null,
+   "name": "S12 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 251,
+   "id": null,
+   "name": "S12 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 252,
+   "id": null,
+   "name": "S12 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 253,
+   "id": null,
+   "name": "S12 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 254,
+   "id": null,
+   "name": "S12 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 255,
+   "id": null,
+   "name": "S12 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 256,
+   "id": null,
+   "name": "S12 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 257,
+   "id": null,
+   "name": "S12 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 258,
+   "id": null,
+   "name": "S12 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 259,
+   "id": null,
+   "name": "S12 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 260,
+   "id": null,
+   "name": "S12 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 261,
+   "id": null,
+   "name": "S12 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 262,
+   "id": null,
+   "name": "S12 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 263,
+   "id": null,
+   "name": "S12 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 264,
+   "id": null,
+   "name": "S13 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 265,
+   "id": null,
+   "name": "S13 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 266,
+   "id": null,
+   "name": "S13 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 267,
+   "id": null,
+   "name": "S13 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 268,
+   "id": null,
+   "name": "S13 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 269,
+   "id": null,
+   "name": "S13 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 270,
+   "id": null,
+   "name": "S13 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 271,
+   "id": null,
+   "name": "S13 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 272,
+   "id": null,
+   "name": "S13 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 273,
+   "id": null,
+   "name": "S13 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 274,
+   "id": null,
+   "name": "S13 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 275,
+   "id": null,
+   "name": "S13 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 276,
+   "id": null,
+   "name": "S13 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 277,
+   "id": null,
+   "name": "S13 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 278,
+   "id": null,
+   "name": "S13 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 279,
+   "id": null,
+   "name": "S13 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 280,
+   "id": null,
+   "name": "S13 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 281,
+   "id": null,
+   "name": "S13 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 282,
+   "id": null,
+   "name": "S13 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 283,
+   "id": null,
+   "name": "S14 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 284,
+   "id": null,
+   "name": "S14 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 285,
+   "id": null,
+   "name": "S14 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 286,
+   "id": null,
+   "name": "S14 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 287,
+   "id": null,
+   "name": "S14 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 288,
+   "id": null,
+   "name": "S14 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 289,
+   "id": null,
+   "name": "S14 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 290,
+   "id": null,
+   "name": "S14 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 291,
+   "id": null,
+   "name": "S14 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 292,
+   "id": null,
+   "name": "S14 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 293,
+   "id": null,
+   "name": "S14 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 294,
+   "id": null,
+   "name": "S14 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 295,
+   "id": null,
+   "name": "S14 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 296,
+   "id": null,
+   "name": "S14 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 297,
+   "id": null,
+   "name": "S14 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 298,
+   "id": null,
+   "name": "S14 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 299,
+   "id": null,
+   "name": "S14 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 300,
+   "id": null,
+   "name": "S14 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 301,
+   "id": null,
+   "name": "S14 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 302,
+   "id": null,
+   "name": "S15 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 303,
+   "id": null,
+   "name": "S15 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 304,
+   "id": null,
+   "name": "S15 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 305,
+   "id": null,
+   "name": "S15 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 306,
+   "id": null,
+   "name": "S15 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 307,
+   "id": null,
+   "name": "S15 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 308,
+   "id": null,
+   "name": "S15 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 309,
+   "id": null,
+   "name": "S15 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 310,
+   "id": null,
+   "name": "S15 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 311,
+   "id": null,
+   "name": "S15 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 312,
+   "id": null,
+   "name": "S15 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 313,
+   "id": null,
+   "name": "S15 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 314,
+   "id": null,
+   "name": "S15 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 315,
+   "id": null,
+   "name": "S15 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 316,
+   "id": null,
+   "name": "S15 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 317,
+   "id": null,
+   "name": "S15 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 318,
+   "id": null,
+   "name": "S15 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 319,
+   "id": null,
+   "name": "S15 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 320,
+   "id": null,
+   "name": "S15 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 321,
+   "id": null,
+   "name": "S16 Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 322,
+   "id": null,
+   "name": "S16 Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 323,
+   "id": null,
+   "name": "S16 Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 324,
+   "id": null,
+   "name": "S16 Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 325,
+   "id": null,
+   "name": "S16 Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 326,
+   "id": null,
+   "name": "S16 Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 327,
+   "id": null,
+   "name": "S16 Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 328,
+   "id": null,
+   "name": "S16 Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 329,
+   "id": null,
+   "name": "S16 Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 330,
+   "id": null,
+   "name": "S16 EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 331,
+   "id": null,
+   "name": "S16 EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 332,
+   "id": null,
+   "name": "S16 EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 333,
+   "id": null,
+   "name": "S16 EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 334,
+   "id": null,
+   "name": "S16 FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 335,
+   "id": null,
+   "name": "S16 Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 336,
+   "id": null,
+   "name": "S16 Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 337,
+   "id": null,
+   "name": "S16 Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 338,
+   "id": null,
+   "name": "S16 End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": true,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 339,
+   "id": null,
+   "name": "S16 Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 340,
+   "id": null,
+   "name": "Slice",
+   "label": "",
+   "display": "1",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "choice",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "min": 1,
+   "max": 16
+  },
+  {
+   "index": 341,
+   "id": null,
+   "name": "Volume",
+   "label": "",
+   "display": "80%",
+   "default": 0.8,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 342,
+   "id": null,
+   "name": "Pitch",
+   "label": "",
+   "display": "0 st",
+   "default": 0.5,
+   "automatable": false,
+   "kind": "choice",
+   "choices": [
+    "-12 st",
+    "-11 st",
+    "-10 st",
+    "-9 st",
+    "-8 st",
+    "-7 st",
+    "-6 st",
+    "-5 st",
+    "-4 st",
+    "-3 st",
+    "-2 st",
+    "-1 st",
+    "0 st",
+    "+1 st",
+    "+2 st",
+    "+3 st",
+    "+4 st",
+    "+5 st",
+    "+6 st",
+    "+7 st",
+    "+8 st",
+    "+9 st",
+    "+10 st",
+    "+11 st",
+    "+12 st"
+   ]
+  },
+  {
+   "index": 343,
+   "id": null,
+   "name": "Cents",
+   "label": "",
+   "display": "0 ct",
+   "default": 0.5,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 344,
+   "id": null,
+   "name": "Reverse",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 345,
+   "id": null,
+   "name": "Pan",
+   "label": "",
+   "display": "Centre",
+   "default": 0.5,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 346,
+   "id": null,
+   "name": "Auto Pan",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 347,
+   "id": null,
+   "name": "Crush",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 348,
+   "id": null,
+   "name": "Echo",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 349,
+   "id": null,
+   "name": "Reverb",
+   "label": "",
+   "display": "0%",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 350,
+   "id": null,
+   "name": "EQ Low",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 351,
+   "id": null,
+   "name": "EQ Mid",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 352,
+   "id": null,
+   "name": "EQ High",
+   "label": "",
+   "display": "0.0 dB",
+   "default": 0.5,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 353,
+   "id": null,
+   "name": "EQ Filter",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "choice",
+   "choices": [
+    "Off",
+    "High Pass",
+    "Low Pass"
+   ]
+  },
+  {
+   "index": 354,
+   "id": null,
+   "name": "FX On",
+   "label": "",
+   "display": "On",
+   "default": 1.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 355,
+   "id": null,
+   "name": "Mute",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 356,
+   "id": null,
+   "name": "Solo",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 357,
+   "id": null,
+   "name": "Start Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 358,
+   "id": null,
+   "name": "End Edge",
+   "label": "",
+   "display": "0%",
+   "default": 0.5,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 359,
+   "id": null,
+   "name": "Lock",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 360,
+   "id": null,
+   "name": "Keep",
+   "label": "",
+   "display": "My File",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "choice",
+   "choices": [
+    "My File",
+    "Preset"
+   ]
+  },
+  {
+   "index": 361,
+   "id": null,
+   "name": "Play Slice",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 362,
+   "id": null,
+   "name": "Play Original",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 363,
+   "id": null,
+   "name": "Randomise FX",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 364,
+   "id": null,
+   "name": "Clear FX",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 365,
+   "id": null,
+   "name": "Clear File",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 366,
+   "id": null,
+   "name": "Capture",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 367,
+   "id": null,
+   "name": "Up",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 368,
+   "id": null,
+   "name": "Down",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 369,
+   "id": null,
+   "name": "Back",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 370,
+   "id": null,
+   "name": "Load",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 371,
+   "id": null,
+   "name": "Line 1",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 372,
+   "id": null,
+   "name": "Line 2",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 373,
+   "id": null,
+   "name": "Line 3",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 374,
+   "id": null,
+   "name": "Line 4",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 375,
+   "id": null,
+   "name": "Line 5",
+   "label": "",
+   "display": "Off",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "bool",
+   "choices": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "index": 376,
+   "id": null,
+   "name": "List",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 377,
+   "id": null,
+   "name": "List",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 378,
+   "id": null,
+   "name": "List",
+   "label": "",
+   "display": "[Factory Samples]",
+   "default": 1.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 379,
+   "id": null,
+   "name": "List",
+   "label": "",
+   "display": "[mpc-host-sim]",
+   "default": 1.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 380,
+   "id": null,
+   "name": "List",
+   "label": "",
+   "display": "[Music]",
+   "default": 1.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 381,
+   "id": null,
+   "name": "Folder",
+   "label": "",
+   "display": "Drives and places   1/9",
+   "default": 1.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 382,
+   "id": null,
+   "name": "Status",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 383,
+   "id": null,
+   "name": "Sample Name",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 384,
+   "id": null,
+   "name": "Sample Info",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 385,
+   "id": null,
+   "name": "Wave 1",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 386,
+   "id": null,
+   "name": "Wave 2",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 387,
+   "id": null,
+   "name": "Wave 3",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 388,
+   "id": null,
+   "name": "Wave 4",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 389,
+   "id": null,
+   "name": "Wave 5",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 390,
+   "id": null,
+   "name": "Wave 6",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 391,
+   "id": null,
+   "name": "Wave 7",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 392,
+   "id": null,
+   "name": "Wave 8",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 393,
+   "id": null,
+   "name": "Wave 9",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 394,
+   "id": null,
+   "name": "Wave 10",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 395,
+   "id": null,
+   "name": "Wave 11",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 396,
+   "id": null,
+   "name": "Wave 12",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 397,
+   "id": null,
+   "name": "Wave 13",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 398,
+   "id": null,
+   "name": "Wave 14",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 399,
+   "id": null,
+   "name": "Wave 15",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 400,
+   "id": null,
+   "name": "Wave 16",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 401,
+   "id": null,
+   "name": "Wave 17",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 402,
+   "id": null,
+   "name": "Wave 18",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 403,
+   "id": null,
+   "name": "Wave 19",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 404,
+   "id": null,
+   "name": "Wave 20",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 405,
+   "id": null,
+   "name": "Wave 21",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 406,
+   "id": null,
+   "name": "Wave 22",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 407,
+   "id": null,
+   "name": "Wave 23",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 408,
+   "id": null,
+   "name": "Wave 24",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 409,
+   "id": null,
+   "name": "Wave 25",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 410,
+   "id": null,
+   "name": "Wave 26",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 411,
+   "id": null,
+   "name": "Wave 27",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 412,
+   "id": null,
+   "name": "Wave 28",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 413,
+   "id": null,
+   "name": "Wave 29",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 414,
+   "id": null,
+   "name": "Wave 30",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 415,
+   "id": null,
+   "name": "Wave 31",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 416,
+   "id": null,
+   "name": "Wave 32",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 417,
+   "id": null,
+   "name": "Wave 33",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 418,
+   "id": null,
+   "name": "Wave 34",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 419,
+   "id": null,
+   "name": "Wave 35",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 420,
+   "id": null,
+   "name": "Wave 36",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 421,
+   "id": null,
+   "name": "Wave 37",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 422,
+   "id": null,
+   "name": "Wave 38",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 423,
+   "id": null,
+   "name": "Wave 39",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 424,
+   "id": null,
+   "name": "Wave 40",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 425,
+   "id": null,
+   "name": "Wave 41",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 426,
+   "id": null,
+   "name": "Wave 42",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 427,
+   "id": null,
+   "name": "Wave 43",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 428,
+   "id": null,
+   "name": "Wave 44",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 429,
+   "id": null,
+   "name": "Wave 45",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 430,
+   "id": null,
+   "name": "Wave 46",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 431,
+   "id": null,
+   "name": "Wave 47",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 432,
+   "id": null,
+   "name": "Wave 48",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 433,
+   "id": null,
+   "name": "Wave 49",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 434,
+   "id": null,
+   "name": "Wave 50",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 435,
+   "id": null,
+   "name": "Wave 51",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 436,
+   "id": null,
+   "name": "Wave 52",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 437,
+   "id": null,
+   "name": "Wave 53",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 438,
+   "id": null,
+   "name": "Wave 54",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 439,
+   "id": null,
+   "name": "Wave 55",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 440,
+   "id": null,
+   "name": "Wave 56",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 441,
+   "id": null,
+   "name": "Wave 57",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 442,
+   "id": null,
+   "name": "Wave 58",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 443,
+   "id": null,
+   "name": "Wave 59",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 444,
+   "id": null,
+   "name": "Wave 60",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 445,
+   "id": null,
+   "name": "Wave 61",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 446,
+   "id": null,
+   "name": "Wave 62",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 447,
+   "id": null,
+   "name": "Wave 63",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 448,
+   "id": null,
+   "name": "Wave 64",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 449,
+   "id": null,
+   "name": "Mark 1",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 450,
+   "id": null,
+   "name": "Mark 2",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 451,
+   "id": null,
+   "name": "Mark 3",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 452,
+   "id": null,
+   "name": "Mark 4",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 453,
+   "id": null,
+   "name": "Mark 5",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 454,
+   "id": null,
+   "name": "Mark 6",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 455,
+   "id": null,
+   "name": "Mark 7",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 456,
+   "id": null,
+   "name": "Mark 8",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 457,
+   "id": null,
+   "name": "Mark 9",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 458,
+   "id": null,
+   "name": "Mark 10",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 459,
+   "id": null,
+   "name": "Mark 11",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 460,
+   "id": null,
+   "name": "Mark 12",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 461,
+   "id": null,
+   "name": "Mark 13",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 462,
+   "id": null,
+   "name": "Mark 14",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 463,
+   "id": null,
+   "name": "Mark 15",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 464,
+   "id": null,
+   "name": "Mark 16",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 465,
+   "id": null,
+   "name": "Mark 17",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 466,
+   "id": null,
+   "name": "Mark 18",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 467,
+   "id": null,
+   "name": "Mark 19",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 468,
+   "id": null,
+   "name": "Mark 20",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 469,
+   "id": null,
+   "name": "Mark 21",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 470,
+   "id": null,
+   "name": "Mark 22",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 471,
+   "id": null,
+   "name": "Mark 23",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 472,
+   "id": null,
+   "name": "Mark 24",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 473,
+   "id": null,
+   "name": "Mark 25",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 474,
+   "id": null,
+   "name": "Mark 26",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 475,
+   "id": null,
+   "name": "Mark 27",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 476,
+   "id": null,
+   "name": "Mark 28",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 477,
+   "id": null,
+   "name": "Mark 29",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 478,
+   "id": null,
+   "name": "Mark 30",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 479,
+   "id": null,
+   "name": "Mark 31",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  },
+  {
+   "index": 480,
+   "id": null,
+   "name": "Mark 32",
+   "label": "",
+   "display": "",
+   "default": 0.0,
+   "automatable": false,
+   "kind": "float",
+   "choices": []
+  }
+ ]
+}

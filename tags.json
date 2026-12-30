@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "shardz",
+  "kind": "instrument",
+  "style": "sampler-rompler",
+  "family": "Sampler",
+  "tags": [
+    "digital",
+    "sampler",
+    "slicer",
+    "arpeggiator",
+    "sequencer",
+    "delay",
+    "reverb",
+    "polyphonic"
+  ],
+  "clap": [
+    "instrument",
+    "sampler",
+    "stereo"
+  ],
+  "vst3": "Instrument|Sampler"
+}
