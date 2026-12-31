@@ -15,6 +15,7 @@
 #include "sh_engine.h"
 #include "sh_files.h"
 #include "gc_preset_report.h"
+#include "gc_banks.h"
 #include "mpc_plugin.h"
 
 #include <atomic>
@@ -49,7 +50,7 @@ public:
     static mpc::PluginInfo info()
     {
         mpc::PluginInfo i;
-        i.name = "Shardz"; i.vendor = "GreasyCratez"; i.uniqueId = MPC_FOURCC('S', 'h', 'r', 'd'); i.version = 1000;
+        i.name = "Shardz"; i.vendor = "GreasyCratez"; i.uniqueId = MPC_FOURCC('S', 'h', 'r', 'd'); i.version = 1010;
         i.isInstrument = true; i.numInputs = 0; i.numOutputs = 2; i.tailSamples = 441000;
         return i;
     }
@@ -91,6 +92,7 @@ public:
         ring_.assign((size_t)kRing * 2, 0.0f);
         kernels();
         eng_->prepare(44100);
+        shelf_.look(pluginDir_);                            // the Bank knob's names
         openFolder("", "");
         for (int j = p_brup; j < p_brup + 9; ++j) keyLast_[j - p_brup] = get(j);
         quietUntil_.store(nowMs() + 2000);
@@ -165,6 +167,7 @@ public:
         if (j == p_t_status) return text(status_);
         if (j == p_t_sname) return text(sname_);
         if (j == p_t_sinfo) return text(sinfo_);
+        if (j == p_bank) { out = shelf_.text((int)std::floor(v + 0.5f)); return true; }
         if (j >= p_w00) { out.clear(); return true; }
         const int n = (int)std::floor(v + 0.5f);
         if (j == p_sample_bpm) {
@@ -431,9 +434,11 @@ private:
             std::string path;
             { std::lock_guard<std::mutex> lk(txt_); path = userPath_; }
             loadUser(path);
+            bankPath_ = "?";                                 // (the Bank knob's number again, from the path)
             restored_.store(false);
         }
         browserTick();
+        banksTick();
         describe();
         captureTick();
         loaded_.store(true);
@@ -458,7 +463,8 @@ private:
         userName_.clear();
         if (path.empty()) { publish(new Sample()); return false; }
         userName_ = stem(path);
-        const std::string found = relocate(path, pluginDir_);
+        std::string found = relocate(path, pluginDir_);
+        if (found.empty()) { shelf_.look(pluginDir_); found = shelf_.path(shelf_.find(path)); }   // the plugin was moved
         Audio a;
         if (found.empty()) userInfo_ = "Missing: " + fitText(baseName(path), 30);
         else if (!loadWav(found, 0.0f, kMaxSeconds, a)) userInfo_ = "Refused: " + fitText(baseName(path), 30);
@@ -536,14 +542,18 @@ private:
         if (e.dir) { openFolder(e.path, ""); return; }
         for (int k = 0; k < kFactory; ++k)
             if (e.path == factoryPath(k)) { captureEnd_.store(true); set(p_sample, (float)(k + 1)); mark(p_sample); sayStatus(std::string("Loaded ") + kFactoryNames[k]); return; }
+        loadFile(e.path);
+    }
+    void loadFile(const std::string& path)                  // a file of yours becomes "My File"
+    {
         captureEnd_.store(true);
         std::string before;
         { std::lock_guard<std::mutex> lk(txt_); before = userPath_; }
         // a file that cannot be read leaves the sound that was there
         Audio probe;
-        if (!loadWav(e.path, 0.0f, 0.1f, probe)) { sayStatus("Refused: " + fitText(baseName(e.path), 30)); return; }
-        { std::lock_guard<std::mutex> lk(txt_); userPath_ = e.path; }
-        if (loadUser(e.path)) { set(p_sample, 0); mark(p_sample); }
+        if (!loadWav(path, 0.0f, 0.1f, probe)) { sayStatus("Refused: " + fitText(baseName(path), 30)); return; }
+        { std::lock_guard<std::mutex> lk(txt_); userPath_ = path; }
+        if (loadUser(path)) { set(p_sample, 0); mark(p_sample); }
         else { std::lock_guard<std::mutex> lk(txt_); userPath_ = before; }
     }
     void browserTick()
@@ -578,6 +588,23 @@ private:
                 sayStatus("File cleared");
             }
         }
+    }
+
+    // ----- the Bank knob: a file of the plugin's Banks folder; it follows what is loaded in another way ----------------
+    void banksTick()
+    {
+        const int n = bankKnob_.turned(pick(get(p_bank), 100), nowMs() < quietUntil_.load());
+        if (n == 0 && shelf_.look(pluginDir_)) mark(p_bank);        // back at None: look for new files
+        if (n > 0 && !shelf_.path(n).empty()) loadFile(shelf_.path(n));
+        if (!bankKnob_.idle()) return;
+        std::string used;
+        if (pick(get(p_sample), kFactory + 1) == 0) { std::lock_guard<std::mutex> lk(txt_); used = userPath_; }
+        if (used == bankPath_) return;
+        bankPath_ = used;
+        const int place = shelf_.find(used);
+        if (pick(get(p_bank), 100) != place) set(p_bank, (float)place);
+        bankKnob_.set(place);
+        mark(p_bank);
     }
 
     // ----- capture ---------------------------------------------------------------------------------------------------
@@ -659,6 +686,9 @@ private:
     std::condition_variable wake_;
     std::vector<BrowseEntry> list_;
     std::string brDir_, userName_, userInfo_, userFile_, capPath_;
+    gcbanks::Shelf shelf_{ gcbanks::wav };
+    gcbanks::Knob bankKnob_;
+    std::string bankPath_;
     std::FILE* file_ = nullptr;
     uint32_t written_ = 0, capRate_ = 44100;
     bool failed_ = false;

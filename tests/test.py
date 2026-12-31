@@ -403,6 +403,8 @@ for _ in range(8):
     tap("brdown")
 check("Shardz Samples" in q.text("t_line3"), "browser finds the player's folder (%s)" % q.text("t_line3"))
 tap("pick3")
+if "Shardz Samples" in q.text("t_line3"):      # it was not marked yet (Banks sits above it): the second tap opens
+    tap("pick3")
 check(q.text("t_line3") == "my four", "and opens it (%s)" % q.text("t_line3"))
 q.set(brload=1)
 x = q.run(1.0, pause=0.002)

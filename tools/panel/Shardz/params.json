@@ -3,7 +3,7 @@
  "vendor": "GreasyCratez",
  "uid": "Shrd",
  "uidInt": 1399353956,
- "version": 1000,
+ "version": 1010,
  "isInstrument": true,
  "numInputs": 0,
  "numOutputs": 2,
@@ -5182,7 +5182,7 @@
    "id": null,
    "name": "List",
    "label": "",
-   "display": "[mpc-host-sim]",
+   "display": "[Banks]",
    "default": 1.0,
    "automatable": false,
    "kind": "float",
@@ -5193,7 +5193,7 @@
    "id": null,
    "name": "List",
    "label": "",
-   "display": "[Music]",
+   "display": "[mpc-host-sim]",
    "default": 1.0,
    "automatable": false,
    "kind": "float",
@@ -5204,7 +5204,7 @@
    "id": null,
    "name": "Folder",
    "label": "",
-   "display": "Drives and places   1/9",
+   "display": "Drives and places   1/10",
    "default": 1.0,
    "automatable": false,
    "kind": "float",
@@ -6298,6 +6298,20 @@
    "automatable": false,
    "kind": "float",
    "choices": []
+  },
+  {
+   "index": 481,
+   "id": null,
+   "name": "Bank",
+   "label": "",
+   "display": "None",
+   "default": 0.0,
+   "automatable": true,
+   "kind": "choice",
+   "choices": [
+    "None",
+    "--"
+   ]
   }
  ]
 }

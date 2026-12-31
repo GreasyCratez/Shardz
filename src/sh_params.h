@@ -5,7 +5,7 @@ enum ParamKind { kFloat, kLog, kInt, kBool, kChoice };
 struct ParamSpec { const char* id; const char* name; ParamKind kind; float min, max, def; const char* unit; int dec; const char* choices; int automatable; };
 enum { p_volume, p_sample, p_attack, p_start, p_end, p_slices, p_slicing, p_keymode, p_select, p_playback, p_release, p_sustain, p_transpose, p_sync, p_sample_bpm, p_arp, p_arp_rate, p_arp_dir, p_pulse_depth, p_pulse_rate, p_pulse_feel, p_pulse_swing, p_echo_time, p_echo_fb, p_echo_tone, p_echo_level, p_verb_size, p_verb_damp, p_verb_level, p_rnd_pan, p_rnd_apan, p_rnd_crush, p_rnd_echo, p_rnd_verb, p_rnd_eq, p_rnd_rev, kMain };
 enum { f_vol, f_pitch, f_cents, f_rev, f_pan, f_apan, f_crush, f_echo, f_verb, f_eqlo, f_eqmid, f_eqhi, f_filt, f_fxon, f_mute, f_solo, f_nstart, f_nend, f_lock, kFields };
-constexpr int kSlices = 16, kSlice0 = 36, kSound = 340, kCols = 64, kNumParams = 481;
+constexpr int kSlices = 16, kSlice0 = 36, kSound = 340, kCols = 64, kNumParams = 482;
 constexpr int p_sel = 340;
 constexpr int p_edit = 341;
 constexpr int p_keep = 360;
@@ -27,6 +27,7 @@ constexpr int p_t_sname = 383;
 constexpr int p_t_sinfo = 384;
 constexpr int p_w00 = 385;
 constexpr int p_m00 = 449;
+constexpr int p_bank = 481;
 static const ParamSpec kParams[kNumParams] = {
   {"volume", "Output", kFloat, -40.0f, 12.0f, 0.0f, "dB", 1, "", 1},
   {"sample", "Sample", kChoice, 0.0f, 7.0f, 1.0f, "", 0, "My File|Break Loop|Vocal Chop|Chord Stabs|Pluck Riff|Bell Line|Bass Walk|Glass Air", 1},
@@ -509,6 +510,7 @@ static const ParamSpec kParams[kNumParams] = {
   {"m29", "Mark 30", kInt, 0.0f, 256.0f, 0.0f, "", 0, "", 0},
   {"m30", "Mark 31", kInt, 0.0f, 256.0f, 0.0f, "", 0, "", 0},
   {"m31", "Mark 32", kInt, 0.0f, 256.0f, 0.0f, "", 0, "", 0},
+  {"bank", "Bank", kInt, 0.0f, 99.0f, 0.0f, "", 0, "", 1},
 };
 constexpr int kNumPrograms = 34;
 static const char* const kProgramNames[kNumPrograms] = {"Init", "Snare Echo", "Break Sixteen", "Crushed Kit", "Turnaround", "Stutter Arp", "Pulse Break", "Wide Kit", "Backwards Hats", "Half Tape", "Chop Choir", "Voice Melody", "Talking Keys", "Vocal Gate", "Vowel Arp", "Stab Pads", "Dub Stabs", "Evolving Chords", "Chord Loop Keys", "Low Pass Soul", "One Note Harp", "Pluck Arp", "Loop Pluck Pad", "Pluck Wander", "Bell Keys", "Bell Rain", "Reverse Bells", "Bass Pads", "Bass Keys", "Bass Sequence", "Glass Drone", "Glass Keys", "Shard Gate", "Attack Finder"};

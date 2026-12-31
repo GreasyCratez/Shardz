@@ -170,7 +170,7 @@ class Kit:
         fn, sub = page.d["key"], page.d["tab"]
         self.tabs.append(obj(("version", 1), ("tabName", page.id), ("fnKeyIndex", fn), ("fnKeySubIndex", sub),
                              ("componentDefinition", comp([], self.kids, T["back"], bg_image=file)), ("qlinkBoundsData", boxes)))
-        self.links.append(obj(("Tab", fn + 1), ("SubTab", sub + 1), ("Bank Direction", "Column"), ("Q-Links", qmap(groups))))
+        self.links.append(obj(("Tab", fn + 1), ("SubTab", sub + 1), ("Bank Direction", "Column"), ("Q-Links", qmap(groups + [[ID[k] for k in c] for c in page.d.get("more", [])]))))
         im = self.bg.copy()
         im.alpha_composite(self.fg)
         im.convert("RGB").save(PRE / ("%d-%s.png" % (n + 1, page.id)))

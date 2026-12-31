@@ -5,7 +5,7 @@
 One sound broken into sixteen pieces, for Akai MPC standalones: load a WAV, cut it into 1 to 16 slices, and play them
 from the pads or as a melody.
 
-**Status: 0.1.0, tested on an MPC Key 61.** The CPU load on the MPC has not been measured.
+**Status: 0.1.1, tested on an MPC Key 61 (MPC OS 3.11.0.12).** The CPU load on the MPC has not been measured.
 
 ## Playing it
 - **Slice Keys** (default): note 36 (pad A01) is slice 1, the next pad slice 2, and so on; past the last slice it starts
@@ -33,6 +33,10 @@ from the pads or as a melody.
   (16 bit stereo, 60 s at most, never overwriting). Load it into the MPC from there. Loading another sound ends it.
   Captures of built-in sounds go to the plugin's drive.
 
+**Without a touch screen:** put WAV files in `Content/Banks` inside the plugin folder. On FILE, turn **Bank** (the top knob of
+the second Q-Link column; it is not drawn on the screen) to a file, and it loads at once. Added files? Turn the knob back to
+None and it looks again. Updating the plugin replaces that folder, so keep a copy of your files.
+
 ## Limits
 - Audio is not stored in the project, only the path. No drag and drop, no undo, no Slice Grid, no time stretch.
 - The waveform is drawn from 64 live stretches; slices are cut with Start, End, Slicing and each slice's edge knobs, not
@@ -54,6 +58,8 @@ program levels `python tools/level.py`. Licence: MIT.
 
 ## Changes
 
+- 0.1.1: a `Banks` folder inside the plugin folder, with a Bank knob on FILE, so your files load without a touch screen.
+  Tested on the MPC Key 61 (MPC OS 3.11.0.12).
 - 0.1.0: first public release.
 
 ## Contact

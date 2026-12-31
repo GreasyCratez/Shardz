@@ -71,7 +71,7 @@ PAGES = [
         frames=[((944, 64, 1236, 620), "GOOD TO KNOW", "cream")],
         notes=[(962, 126, ["*BPM SYNC", "Speeds the sample up or", "down to fit the tempo.", "The pitch moves too.", "", "*ARP", "Steps through the keys", "you hold.", "",
                            "*PULSE", "Chops the volume in", "time. FEEL makes it", "dotted or triplet."])]),
-    dict(id="FILE", key=5, tab=0, sub="load a sound, keep a take", x=644, w=236, cols=[
+    dict(id="FILE", key=5, tab=0, sub="load a sound, keep a take", x=644, w=236, more=[["bank"]], cols=[   # more: Q-Links with nothing drawn
         ("SOUND", "cream", [("sample", "SOUND", dict(size=25)), ("keep", "KEEP", dict(size=25)), ("slicing", "CUT BY", dict(size=25)), ("slices", "SLICES")])],
         frames=[((44, 64, 636, 620), "FILES", "blue"), ((888, 64, 1236, 620), "NOW LOADED", "blue")], glasses=[LIST, (902, 98, 1222, 176)],
         keys=dict({p: dict(box=(58 + 143 * n, 440, 58 + 143 * n + 135, 506), text=t, size=25) for n, (p, t) in enumerate((("brup", "UP"), ("brdown", "DOWN"), ("brback", "BACK"), ("brload", "LOAD")))},

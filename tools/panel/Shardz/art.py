@@ -253,4 +253,4 @@ PROGRAM_MODE = [["slices", "select", "playback", "keymode"], ["sample", "start",
 def SKIP(pid):
     """per-slice values (set through the e_ controls on SLICE), the displays and the texts"""
     slice_value = pid[0] == "s" and pid.split("_")[0][1:].isdigit() and pid.split("_")[1] not in ("vol", "mute")
-    return slice_value or pid.startswith("t_") or (pid[0] in "wm" and pid[1:].isdigit())
+    return slice_value or pid == "bank" or pid.startswith("t_") or (pid[0] in "wm" and pid[1:].isdigit())

@@ -129,6 +129,8 @@ for k in range(COLS):
 # else 1 + slice * 16 + lit dots (crush 1, echo 2, reverb 4, pan 8) on the column pair where that slice starts
 for k in range(COLS // 2):           # one for every two columns
     it("m%02d" % k, "Mark %d" % (k + 1), 0, 256, 0, auto=False)
+# (0.1.1) a file of the Banks folder on a knob, for hosts without a touch screen. 0 = none
+it("bank", "Bank", 0, 99, 0)
 
 IDS = [p[0] for p in PARAMS]
 assert len(IDS) == len(set(IDS))
@@ -207,7 +209,7 @@ def write():
     out.append("enum { " + ", ".join("f_" + x[0] for x in FIELDS) + ", kFields };")
     out.append("constexpr int kSlices = %d, kSlice0 = %d, kSound = %d, kCols = %d, kNumParams = %d;" % (N, MAIN, SOUND, COLS, len(PARAMS)))
     screen = ["sel", "e_vol", "keep", "audition", "playorig", "randomise", "clearfx", "clearfile", "capture", "brup", "brdown",
-              "brback", "brload", "pick1", "t_line1", "t_path", "t_status", "t_sname", "t_sinfo", "w00", "m00"]
+              "brback", "brload", "pick1", "t_line1", "t_path", "t_status", "t_sname", "t_sinfo", "w00", "m00", "bank"]
     for s in screen:
         out.append("constexpr int p_%s = %d;" % (s.replace("e_vol", "edit"), IDS.index(s)))
     q = lambda s: json.dumps(s)
